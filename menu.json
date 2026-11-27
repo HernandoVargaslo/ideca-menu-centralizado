@@ -249,7 +249,20 @@
     {
       "id": "catastro",
       "label": "Catastro",
-      "url": "https://www.catastrobogota.gov.co/"
+      "url": "https://www.catastrobogota.gov.co/",
+      "dropdownClass": "dropdown-left",
+      "children": [
+        {
+          "id": "catastro-bogota",
+          "label": "Catastro Bogotá",
+          "url": "https://www.catastrobogota.gov.co/"
+        },
+        {
+          "id": "catastro-en-linea",
+          "label": "Catastro en Línea",
+          "url": "https://catastroenlinea.catastrobogota.gov.co/cel"
+        }
+      ]
     },
     {
       "id": "ayuda",
